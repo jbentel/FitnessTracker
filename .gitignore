@@ -1,0 +1,23 @@
+# Python cache
+_pycache_/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+
+# macOS files
+.DS_Store
+
+# IDE files
+.vscode/
+.idea/
+
+# Python packaging
+*.egg-info/
+
+# Jupyter/IPython
+.ipynb_checkpoints/
+
+# Local data files (optional)
+data/*.csv
